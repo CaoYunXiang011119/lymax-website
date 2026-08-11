@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,47800,o=>{"use strict";o.s(["FF",0,"'MiSans', sans-serif","FOOTER_LINK_CSS",0,'.footer-link { font-family: "MiSans", sans-serif; font-weight: 350; font-size: 32px; color: #999999; text-decoration: none; } .footer-link:hover { color: #ffffff; }'])}]);

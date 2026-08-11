@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/259jbqmx1-lgn.css","style"]
+:HL["/images/BottomBar_logo.png","image"]
+:HL["/images/BottomBar_icon1.png","image"]
+:HL["/images/BottomBar_icon2.png","image"]
+:HL["/images/BottomBar_icon3.png","image"]
+:HL["/images/BottomBar_icon4.png","image"]
+:HL["/images/BottomBar_icon5.png","image"]
+:HL["/images/BottomBar_shop.png","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"terms","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"PcQNls4enkPcz5uE67Swq"}
